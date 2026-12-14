@@ -15,6 +15,7 @@ import project11 from "../assets/project11.png";
 import project12 from "../assets/project12.png";
 import project13 from "../assets/project13.png";
 import projectPharma from "../assets/projectPharma2.png";
+import projectZuryo from "../assets/projectZuryo.png";
 import CV_Automation from "../assets/CV_Automation.png";
 import Gmail_Automation from "../assets/Gmail_Automation.png";
 
@@ -42,12 +43,35 @@ const projects = [
     featured: true,
   },
 
+  {
+    id: 16,
+    title: "Zuryo Fitness",
+    description:
+      "Built an on-demand fitness trainer booking platform using React, TypeScript, Node.js, Express, and MongoDB. Engineered instant and scheduled session booking, dynamic pricing, Razorpay payment integration with atomic package deductions, a server-authoritative session timer, role-based dashboards for customers, trainers, and admins, and AI-powered workout recommendations using Gemini and NVIDIA NIM APIs.",
+    img: projectZuryo,
+    category: "fullstack",
+    tech: [
+      "TypeScript",
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Razorpay API",
+      "Gemini API",
+      "NVIDIA NIM",
+      "Tailwind CSS",
+    ],
+    site: "https://zuryo-fitness.netlify.app",
+    github: "https://github.com/Manish-Yadav77/Zuryo_Fitness_App",
+    featured: true,
+  },
+
   // ⭐ FEATURED PROJECT 2 — WealthX
   {
     id: 1,
-    title: "WealthX - Funded Trader & Prop Trading Platform",
+    title: "WealthX",
     description:
-      "Built a full-stack prop trading evaluation platform for a client to manage funded trader challenges ranging from 3.5 Lakh to 50 Lakh capital accounts. Engineered client-facing evaluation rule tracking (daily loss limits, maximum drawdown, profit targets), dynamic challenge plan selection, user wallet deposit processing, payment receipt uploads with real-time admin approval workflows, and automated profit payout tracking.",
+      "Built a full-stack digital product platform using React and Node.js with client-facing payment verification workflows and seller management panels. Implemented role-based access control (RBAC), manual QR transaction verification to validate buyer and seller claims, transaction audit trails, and responsive client dashboards for real-time order tracking and submission history, driving a 40% increase in verified transactions.",
     img: project10,
     category: "fullstack",
     tech: [
