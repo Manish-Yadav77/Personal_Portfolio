@@ -42,7 +42,7 @@ const projects = [
     github: "#",
     featured: true,
   },
-
+  // ⭐ FEATURED PROJECT 2 — Zuryo Fitness
   {
     id: 16,
     title: "Zuryo Fitness",
@@ -66,7 +66,7 @@ const projects = [
     featured: true,
   },
 
-  // ⭐ FEATURED PROJECT 2 — WealthX
+  // ⭐ FEATURED PROJECT 3 — WealthX
   {
     id: 1,
     title: "WealthX",
@@ -88,7 +88,7 @@ const projects = [
     featured: true,
   },
 
-  // ⭐ FEATURED PROJECT 3 — n8n ATS CV Automation (Featured n8n Workflow)
+  // ⭐ FEATURED PROJECT 4 — n8n ATS CV Automation (Featured n8n Workflow)
   {
     id: 2,
     title: "WhatsApp ATS CV Generator & PDF Automation",
@@ -151,7 +151,7 @@ const projects = [
     tech: ["React.js", "Tailwind CSS", "JavaScript (ES6+)"],
     site: "https://medcarespharmacy.netlify.app/",
     github: "#",
-    featured: false,
+    featured: true,
   },
   {
     id: 5,
