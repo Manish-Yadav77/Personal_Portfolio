@@ -13,7 +13,7 @@ const experiences = [
   {
     company: "Kodu - Powered by Dhurina",
     role: "Full Stack Developer Intern",
-    period: "October 2024 - April 2025",
+    period: "January 2025 - April 2025",
     description:
       "Completed intensive Full Stack Development program and internship focused on MERN stack architecture. Developed robust backend REST APIs, structured MongoDB schemas, and built responsive, clean UI components using React.js, Node.js, Express.js, and TypeScript.",
   },

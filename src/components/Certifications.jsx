@@ -128,9 +128,9 @@ const certifications = [
   },
   {
     id: 9,
-    title: "Full Stack Development Internship (6-Month)",
+    title: "Full Stack Development Internship (3-Month)",
     issuer: "Kodu - Powered by Dhurina",
-    date: "October 2024 - April 2025",
+    date: "January 2025 - April 2025",
     description:
       "Worked on frontend and full stack application development, reusable UI components, API integration, and responsive web interfaces.",
     type: "certificate",
